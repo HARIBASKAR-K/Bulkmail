@@ -1,0 +1,27 @@
+# ===== NODE =====
+**/node_modules/
+
+# ===== ENV FILES (VERY IMPORTANT) =====
+backend/.env
+backend/.env.*
+.env
+.env.*
+
+# ===== BUILD OUTPUTS =====
+**/dist/
+**/build/
+
+# ===== LOG FILES =====
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ===== SYSTEM FILES =====
+.DS_Store
+Thumbs.db
+
+# ===== VERCEL =====
+.vercel
+
+# ===== RENDER =====
+.render
